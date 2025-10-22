@@ -1,0 +1,5 @@
+{
+  "name": "VidPrompt Studio",
+  "description": "A free, offline-first web application for AI-powered video narration and editing, simulating local AI tools and FFmpeg for video processing.",
+  "requestFramePermissions": []
+}
